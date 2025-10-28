@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <!-- Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2P3SX31Y5"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-P2P3SX31Y5');
+        </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "gamecont">
+        <h1 class="title">Tic Tac Toe </h1>
+        <div id="name-in" class="name-in">
+            <input type="text" id="px" placeholder="Enter Player X Name">
+            <input type="text" id="po" placeholder="Enter Player o Name">
+            <button id="startbtn" class="btn">Start Game</button>
+        </div>
+        <div id="game-area" class="hidden">
+            <div class="board" id="board">
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+                <div class="cell" data-cell></div>
+            </div>
+            <div class="msg" id="msg"></div>
+            <button id="resetbtn" class="btn small">Restart Game.</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: #BC6C25;
+    color: #283618;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gamecont{
+    align-items: center;
+    justify-content: center;
+    background: #fefae0;
+    border:1px solid #283618;
+    backdrop-filter: blur(15px);
+    border-radius: 16px;
+    padding: 2rem;
+    width: min(90vh,380px);
+    text-align: center;
+    box-shadow: 0 0 20px #DDA15E;
+    transition: all 0.4s ease;
+}
+.title{
+    font-size: clamp(1.6rem,4vh,2rem);
+    letter-spacing: 3px;
+    color: #283618; 
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #283618;
+    padding-bottom: 0.5rem;
+}
+.name-in{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.name-in input{
+    padding: 0.8rem;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: #DDA15E;
+    color: #e0e6ff;
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+.btn {
+    background: linear-gradient(90deg, #283618, #606C38);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+.btn:active {
+    transform: scale(0.95);
+}
+.btn:hover {
+    background: linear-gradient(90deg, #606C38, #283618);
+}
+.btn.small {
+    margin-top: 1.2rem;
+    font-size: 0.9rem;
+}
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, min(28vw, 100px));
+    gap: 0.6rem;
+    justify-content: center;
+    margin-top: 1.8rem;
+}
+.cell {
+    width: min(28vw, 100px);
+    height: min(28vw, 100px);
+    background: #DDA15E ;
+    border: 1px solid #BC6C25;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(1.6rem, 6vw, 2.2rem);
+    color: #DDA15E;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+.cell:active {
+    transform: scale(0.9);
+    background: #BC6C25;
+}
+.cell.x {
+    color: #283618;
+}
+.cell.o {
+    color: #BC6C25;
+} 
+.msg{
+    margin-top: 1.3rem;
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    color: #283618;
+    height: 1.5rem;
+}
+.hidden{
+    display:none;
+}
